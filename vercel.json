@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "bun install",
+  "buildCommand": "mkdir -p db && export DATABASE_URL=\"file:$PWD/db/custom.db\" && bunx prisma db push && bun scripts/vercel-seed.ts && next build"
+}
